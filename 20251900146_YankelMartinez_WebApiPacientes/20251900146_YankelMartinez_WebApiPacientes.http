@@ -1,0 +1,6 @@
+@_20251900146_YankelMartinez_WebApiPacientes_HostAddress = http://localhost:5296
+
+GET {{_20251900146_YankelMartinez_WebApiPacientes_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
